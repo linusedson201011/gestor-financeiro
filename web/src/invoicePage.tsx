@@ -44,4 +44,4 @@ export default function invoicePage(){
             <InvoiceTable datas={invoices}/>
         </main>
     </>;
-}
+};
